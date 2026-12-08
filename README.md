@@ -75,11 +75,11 @@
     </section>
     <section id="profile">
         <h2>Student Details</h2>
-        <p><b>Name:</b> Shaik Karishma Banu</p>
-        <p><b>Roll Number:</b> 26001556</p>
-        <p><b>Branch:</b> Computer Science</p>
-        <p><b>Year:</b> First Year</p>
-        <p><b>Email:</b> karishmabanu0813@gmail.com</p>
+        <p> <b>Name:</b> Shaik Karishma Banu </p>
+        <p> <b>Roll Number:</b> 26001556 </p>
+        <p> <b>Branch:</b> Computer Science </p>
+        <p> <b>Year:</b> First Year</p>
+        <p> <b>Email:</b> karishmabanu0813@gmail.com </p>
     </section>
     <section id="courses">
         <h2>Courses</h2>
