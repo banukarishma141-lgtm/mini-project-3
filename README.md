@@ -5,7 +5,6 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Student Information Portal</title>
-
     <style>
         body {
             font-family: Arial, sans-serif;
@@ -13,7 +12,6 @@
             margin: 0;
             padding: 20px;
         }
-
         .container {
             max-width: 850px;
             margin: auto;
@@ -21,42 +19,34 @@
             padding: 30px;
             box-shadow: 0 0 5px gray;
         }
-
         h1 {
             color: black;
             font-size: 28px;
         }
-
         h2 {
             color: navy;
             font-size: 20px;
         }
-
         nav a {
             color: blue;
             margin-right: 5px;
         }
-
         nav {
             margin-bottom: 20px;
         }
-
         table {
             width: 100%;
             border-collapse: collapse;
             text-align: center;
         }
-
         th {
             background-color: navy;
             color: white;
         }
-
         th, td {
             border: 1px solid black;
             padding: 10px;
         }
-
         footer {
             margin-top: 30px;
             padding: 20px;
@@ -68,12 +58,10 @@
 <body>
 
 <div class="container">
-
     <header>
         <h1>Student Information Portal</h1>
         <p>Welcome to Student Portal</p>
     </header>
-
     <nav>
         <a href="#home">Home</a>
         <a href="#profile">Profile</a>
@@ -81,22 +69,18 @@
         <a href="#marks">Marks</a>
         <a href="#contact">Contact</a>
     </nav>
-
     <section id="home">
         <h2>Welcome Student</h2>
         <p>This portal provides student information.</p>
     </section>
-
     <section id="profile">
         <h2>Student Details</h2>
-
         <p><b>Name:</b> Shaik Karishma Banu</p>
         <p><b>Roll Number:</b> 26001556</p>
         <p><b>Branch:</b> Computer Science</p>
         <p><b>Year:</b> First Year</p>
         <p><b>Email:</b> karishmabanu0813@gmail.com</p>
     </section>
-
     <section id="courses">
         <h2>Courses</h2>
         <ul>
@@ -106,48 +90,38 @@
             <li>English</li>
         </ul>
     </section>
-
     <section id="marks">
         <h2>Student Marks</h2>
-
         <table>
             <tr>
                 <th>Subject</th>
                 <th>Marks</th>
             </tr>
-
             <tr>
                 <td>Python</td>
                 <td>85</td>
             </tr>
-
             <tr>
                 <td>Mathematics</td>
                 <td>90</td>
             </tr>
-
             <tr>
                 <td>English</td>
                 <td>80</td>
             </tr>
         </table>
     </section>
-
     <section>
         <h2>Attendance</h2>
         <p>Attendance Percentage: 90%</p>
-    </section>
-
-    <section id="contact">
+    </section>    <section id="contact">
         <h2>Contact Us</h2>
     </section>
-
     <footer>
         <p>Email: nriu@gmail.com</p>
         <p>Phone: 9876543210</p>
         <p>Copyright 2026 Student Information Portal</p>
     </footer>
-
 </div>
 
 </body>
